@@ -4,6 +4,13 @@ outpost.nunet {
     errors
 }
 
+nunet {
+    forward . 10.2.25.11 10.2.27.11
+    cache 300
+    log
+    errors
+}
+
 . {
     forward . 8.8.8.8 8.8.4.4
     cache 300
