@@ -1,0 +1,12 @@
+outpost.nunet {
+    file /etc/coredns/zones/outpost.nunet
+    log
+    errors
+}
+
+. {
+    forward . 8.8.8.8 8.8.4.4
+    cache 300
+    log
+    errors
+}

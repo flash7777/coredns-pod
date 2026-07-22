@@ -1,0 +1,23 @@
+$ORIGIN outpost.nunet.
+$TTL 300
+
+@       IN  SOA ns.outpost.nunet. admin.outpost.nunet. (
+            2026072201  ; serial
+            3600        ; refresh
+            600         ; retry
+            86400       ; expire
+            300         ; minimum
+        )
+
+        IN  NS  ns.outpost.nunet.
+
+; Infrastructure
+ns      IN  A   192.168.1.10
+ca      IN  A   10.88.0.9
+
+; Hosts
+hell    IN  A   192.168.1.10
+
+; Services -- hier IPs der Pods eintragen
+; cloud   IN  A   <pod-ip>
+; traefik IN  A   <pod-ip>

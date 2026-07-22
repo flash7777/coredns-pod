@@ -1,0 +1,12 @@
+---
+services:
+  coredns:
+    image: docker.io/coredns/coredns:${COREDNS_TAG:-latest}
+    container_name: coredns
+    restart: always
+    command: -conf /etc/coredns/Corefile
+    volumes:
+      - ./config/Corefile:/etc/coredns/Corefile:ro
+      - ./config/zones:/etc/coredns/zones:ro
+    logging:
+      driver: ${LOG_DRIVER:-journald}
